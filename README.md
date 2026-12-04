@@ -1,146 +1,130 @@
+#👋, Hi, I'm Pamodhaya Ishani!
 
-<!--
-# 👋 Hi, I'm Pamodhaya Ishani!
+🎓 Information Technology Undergraduate | 🔍 Aspiring QA Engineer | ☁️ DevOps & Cloud Computing Enthusiast 
+📍 Sri Lanka
 
-### 💻 IT Undergraduate | Aspiring QA Engineer | DevOps & Cloud Computing Enthusiast
+---
+
+## 🚀 About Me
 
 Welcome to my GitHub profile! I'm an Information Technology undergraduate at SLIIT who is passionate about technology, software quality, and building reliable applications.
+I'm interested in exploring Quality Assurance, DevOps, and Cloud Computing, while continuously improving my technical and problem-solving skills.
 
-I'm interested in exploring **Quality Assurance, DevOps, and Cloud Computing**, while continuously improving my technical and problem-solving skills.
 
----
+I am an Information Technology undergraduate passionate about **Cloud Computing, DevOps, and Infrastructure Automation**. I enjoy building hands-on projects, learning modern cloud technologies, and continuously improving my technical skills through practical experience.
 
-### 👩‍💻 About Me
+Currently, I am developing my knowledge in **Linux, Git, AWS, Docker, Kubernetes, Terraform, Bash scripting, and CI/CD**, while documenting my learning journey through practical labs and GitHub projects.
 
-- 🎓 Information Technology Undergraduate at SLIIT.
-- 🔍 Interested in Software Quality Assurance (QA) and Software Testing.
-- ⚙️ Passionate about DevOps and automation.
-- ☁️ Exploring Cloud Computing and cloud technologies.
-- 💻 Enjoy developing software applications and learning new technologies.
-- 🌱 Always eager to learn, improve, and explore new challenges.
-- 🎯 Goal: To become a skilled professional in QA and DevOps.
+🎯 **Career Goal:** Become a Cloud & DevOps Engineer and contribute to building reliable, scalable, and automated cloud solutions.
 
 ---
 
-### 🛠️ Technical Skills & Technologies
+## 🧰 Tech Stack
 
-**Programming Languages**
+### 💻 Programming & Scripting
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat&logo=gnubash&logoColor=white)
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+---
 
-**Frontend Development**
+### ☁️ Cloud & DevOps
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+---
 
-**Backend & Database**
+### 🌐 Web Development
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+---
 
-**Testing & QA**
+### 🗄️ Databases
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Testing](https://img.shields.io/badge/Software_Testing-2E8B57?style=for-the-badge)
+---
 
-- Manual Testing
-- Test Case Design
-- API Testing
+## 📂 Featured Projects
 
-**DevOps & Cloud (Currently Exploring)**
+### ☁️ AWS Cloud & DevOps Practicals
+- Hands-on AWS Console and AWS CLI practical exercises
+- EC2 deployment using Console and CLI
+- AWS Resource Tracker automation using Bash and AWS CLI
+- Practical cloud learning documentation
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+### 📘 DevOps Learning Repository
+- Structured DevOps learning notes
+- Linux, Git, Python, AWS, Docker, Kubernetes and Terraform
+- Practical labs and continuous documentation
 
+### 🌱 SmartAgri
+- MERN-based farmer–buyer platform
+- Implemented Reviews, Support Tickets, Contact Us and FAQ modules
+
+### ✅ TickOff
+- Android habit tracker with mood journal and hydration reminders
+- Built using Kotlin and Android Studio
+
+---
+
+## 📚 Currently Learning
+
+- Linux System Administration
+- AWS Cloud Services
+- Docker & Kubernetes
+- Terraform (Infrastructure as Code)
 - CI/CD Pipelines
+- GitHub Actions
+- Bash Scripting
 
 ---
 
-### 🚀 Featured Projects
+## 🏆 Certifications & Badges
 
-- **StudyNest** – Smart Campus Study Area Management System.
-- **Smart Campus Operations Hub** – Resource Booking Management System.
-- **LAROO** – Beauty Salon Management System.
-- **TableFlow** – Application development project using Flutter technologies.
-
----
-
-### 🌱 Currently Learning
-
-- Software Quality Assurance
-- Automation Testing
-- API Testing
-- DevOps Fundamentals
-- Cloud Computing
-- Docker & Containerization
-- CI/CD Automation
+- 🏅 Microsoft AI Skills Fest 2026
+- 📜 Linux Fundamentals
+- 🚀 Continuously expanding Cloud & DevOps certifications
 
 ---
 
-### 💡 Areas of Interest
+## 🤝 Connect With Me
 
-- Quality Assurance Engineering
-- Software Testing & Automation
-- DevOps Engineering
-- Cloud Computing
-- Software Development
-- Continuous Integration & Continuous Deployment
+💼 LinkedIn  
+www.linkedin.com/in/navodya-jayathunga-9a1a1636b
 
----
-
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+📧 Email  
+navodyajayathunga@gmail.com
 
 ---
 
-### 🤝 Connect With Me
+⭐ **Actively seeking Cloud & DevOps Internship opportunities. Always open to learning, collaborating, and building impactful solutions.**
 
-<p align="left">
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="YOUR_PORTFOLIO_URL">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-</p>
+# Want to know more?
 
----
 
-### ✨ A Little Reminder
 
-*"Learning never stops. Every line of code, every test, and every challenge brings me one step closer to my goals."*
+[<img alt="linkedin link" src="https://img.shields.io/badge/My%20Portfolio-https%3A%2F%2Ftanaytoshniwal.me-brightgreen" />](https://tanaytoshniwal.me) 
 
-⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+[<img alt="resume link" src="https://img.shields.io/badge/My%20CV-Download%20my%20Resume-blue" />](https://tanaytoshniwal.me/assets/tanay-toshniwal-resume.pdf)
 
-**Pamodhaya/Pamodhaya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[<img alt="email" src="https://img.shields.io/badge/Email%20me-pamodhaya.ishani%40gmail.me-orange" />](mailto:pamodhaya.ishani@gmail.me) 
 
-Here are some ideas to get you started:
+<img alt="GitHub followers" src="https://img.shields.io/github/followers/tanaytoshniwal?label=Follow%20Me&style=social" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+-----
+Credits: [tanaytoshniwal](https://github.com/tanaytoshniwal)
