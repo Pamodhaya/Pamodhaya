@@ -1,21 +1,27 @@
-#👋, Hi, I'm Pamodhaya Ishani!
+## 👋, Hi, I'm Pamodhaya Ishani!
+---
 
 🎓 Information Technology Undergraduate | 🔍 Aspiring QA Engineer | ☁️ DevOps & Cloud Computing Enthusiast 
 📍 Sri Lanka
 
 ---
 
-## 🚀 About Me
-
 Welcome to my GitHub profile! I'm an Information Technology undergraduate at SLIIT who is passionate about technology, software quality, and building reliable applications.
-I'm interested in exploring Quality Assurance, DevOps, and Cloud Computing, while continuously improving my technical and problem-solving skills.
 
+I'm interested in exploring **different areas of the IT industry including Quality Assurance, DevOps, and Cloud Computing**, while continuously improving my technical and problem-solving skills.
 
-I am an Information Technology undergraduate passionate about **Cloud Computing, DevOps, and Infrastructure Automation**. I enjoy building hands-on projects, learning modern cloud technologies, and continuously improving my technical skills through practical experience.
+I enjoy learning new technologies, adapting to challenges, solving problems, and turning ideas into practical solutions.
 
-Currently, I am developing my knowledge in **Linux, Git, AWS, Docker, Kubernetes, Terraform, Bash scripting, and CI/CD**, while documenting my learning journey through practical labs and GitHub projects.
+---
+### 👩‍💻 About Me
 
-🎯 **Career Goal:** Become a Cloud & DevOps Engineer and contribute to building reliable, scalable, and automated cloud solutions.
+- 🎓 Information Technology Undergraduate at SLIIT.
+- 🔍 Interested in Software Quality Assurance (QA) and Software Testing.
+- ⚙️ Passionate about DevOps and automation.
+- ☁️ Exploring Cloud Computing and cloud technologies.
+- 💻 Enjoy developing software applications and learning new technologies.
+- 🌱 Always eager to learn, improve, and explore new challenges.
+- 🎯 Goal: To become a skilled professional in QA and DevOps.
 
 ---
 
@@ -25,20 +31,7 @@ Currently, I am developing my knowledge in **Linux, Git, AWS, Docker, Kubernetes
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=flat&logo=gnubash&logoColor=white)
 
----
-
-### ☁️ Cloud & DevOps
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
 
 ---
 
@@ -52,6 +45,13 @@ Currently, I am developing my knowledge in **Linux, Git, AWS, Docker, Kubernetes
 
 ---
 
+### ☁️ Cloud & DevOps
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+---
+
 ### 🗄️ Databases
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
@@ -61,70 +61,53 @@ Currently, I am developing my knowledge in **Linux, Git, AWS, Docker, Kubernetes
 
 ## 📂 Featured Projects
 
-### ☁️ AWS Cloud & DevOps Practicals
-- Hands-on AWS Console and AWS CLI practical exercises
-- EC2 deployment using Console and CLI
-- AWS Resource Tracker automation using Bash and AWS CLI
-- Practical cloud learning documentation
+### 🎓 StudyNest – Smart Campus Space Management System
+- Smart campus platform for finding available study spaces and lecture halls
+- Contributed to frontend and backend development of the Low-Peak Study Area Management module
 
-### 📘 DevOps Learning Repository
-- Structured DevOps learning notes
-- Linux, Git, Python, AWS, Docker, Kubernetes and Terraform
-- Practical labs and continuous documentation
+### 🏫 CampusOps Hub – Smart Campus Operations Hub
+- Campus resource booking management system with approval and cancellation workflows
+- Developed booking management features, including CRUD operations, validation, conflict prevention, and booking history
+- Built using React, Spring Boot, MongoDB, and Tailwind CSS
 
-### 🌱 SmartAgri
-- MERN-based farmer–buyer platform
-- Implemented Reviews, Support Tickets, Contact Us and FAQ modules
+### 💄 LAROO – Beauty Salon Management System
+- Beauty salon management system for appointments, services, payments, and inventory
+- Includes appointment scheduling, invoices, discounts, stock management, and business reports
 
-### ✅ TickOff
-- Android habit tracker with mood journal and hydration reminders
-- Built using Kotlin and Android Studio
+### 🍽️ TableFlow – Restaurant Reservation & Queue Management System
+- Restaurant platform for managing table reservations and customer queues
+- Contributed to Table Management and Reservation Management functionalities
 
 ---
 
 ## 📚 Currently Learning
 
-- Linux System Administration
-- AWS Cloud Services
-- Docker & Kubernetes
-- Terraform (Infrastructure as Code)
-- CI/CD Pipelines
-- GitHub Actions
-- Bash Scripting
+- Python
+- Playwright automation testing
 
 ---
 
 ## 🏆 Certifications & Badges
 
-- 🏅 Microsoft AI Skills Fest 2026
-- 📜 Linux Fundamentals
-- 🚀 Continuously expanding Cloud & DevOps certifications
+- 🏅 Introduction to Amazon Q Developer (Technical) – AWS Training & Certification
+-	📜 MongoDB Data Modeling Path – MongoDB University
+- 🏆 MongoDB Python Developer Path – MongoDB University
+
 
 ---
 
 ## 🤝 Connect With Me
 
 💼 LinkedIn  
-www.linkedin.com/in/navodya-jayathunga-9a1a1636b
+www.linkedin.com/in/pamodhaya-ishani-450783384
 
 📧 Email  
-navodyajayathunga@gmail.com
+pamodhaya.ishani@gmail.com
 
 ---
 
-⭐ **Actively seeking Cloud & DevOps Internship opportunities. Always open to learning, collaborating, and building impactful solutions.**
+⭐ **Actively seeking Quality Assurance, DevOps, and Cloud Computing Internship opportunities. Always open to learning, collaborating, and building impactful solutions.**
 
-# Want to know more?
-
-
-
-[<img alt="linkedin link" src="https://img.shields.io/badge/My%20Portfolio-https%3A%2F%2Ftanaytoshniwal.me-brightgreen" />](https://tanaytoshniwal.me) 
-
-[<img alt="resume link" src="https://img.shields.io/badge/My%20CV-Download%20my%20Resume-blue" />](https://tanaytoshniwal.me/assets/tanay-toshniwal-resume.pdf)
-
-[<img alt="email" src="https://img.shields.io/badge/Email%20me-pamodhaya.ishani%40gmail.me-orange" />](mailto:pamodhaya.ishani@gmail.me) 
-
-<img alt="GitHub followers" src="https://img.shields.io/github/followers/tanaytoshniwal?label=Follow%20Me&style=social" />
 
 -----
 Credits: [tanaytoshniwal](https://github.com/tanaytoshniwal)
