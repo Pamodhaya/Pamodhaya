@@ -110,4 +110,3 @@ pamodhaya.ishani@gmail.com
 
 
 -----
-Credits: [tanaytoshniwal](https://github.com/tanaytoshniwal)
