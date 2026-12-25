@@ -5,11 +5,13 @@
 
 ---
 
-Welcome to my GitHub profile! I'm an Information Technology undergraduate at SLIIT who is passionate about technology, software quality, and building reliable applications.
+Welcome to my GitHub profile!
 
-I'm interested in exploring **different areas of the IT industry including Quality Assurance, DevOps, and Cloud Computing**, while continuously improving my technical and problem-solving skills.
+I'm an Information Technology undergraduate at Sri Lanka Institute of Information Technology (SLIIT) with an interest in IT Project Management, project coordination, and delivering successful technology projects.
 
-I enjoy learning new technologies, adapting to challenges, solving problems, and turning ideas into practical solutions.
+I enjoy working with teams, organizing tasks, solving problems, and contributing to software development projects. My technical background helps me understand software development processes while developing my skills in project planning, coordination, documentation, and team collaboration.
+
+I'm continuously learning and improving my knowledge of project management methodologies, tools, and practices.
 
 ---
 ### 👩‍💻 About Me
