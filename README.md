@@ -42,12 +42,10 @@ I'm continuously learning and improving my knowledge of project management metho
 ---
 
 ### 📈 Data Analysis & Reporting
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
-![Microsoft PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat&logo=microsoftpowerpoint&logoColor=white)
-![Microsoft Word](https://img.shields.io/badge/Word-2B579A?style=flat&logo=microsoftword&logoColor=white)
-
-
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=googleanalytics&logoColor=black)
+![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=libreofficecalc&logoColor=white)
+![Microsoft PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat&logo=libreofficeimpress&logoColor=white)
+![Microsoft Word](https://img.shields.io/badge/Word-2B579A?style=flat&logo=libreofficewriter&logoColor=white)
 ---
 
 ### 💻 Programming & Scripting
@@ -68,17 +66,18 @@ I'm continuously learning and improving my knowledge of project management metho
 
 ---
 
+### 🗄️ Databases
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white&utm)
+
+---
+
 ### ☁️ Cloud & DevOps
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
----
-
-### 🗄️ Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white&utm)
 
 ---
 
@@ -105,8 +104,11 @@ I'm continuously learning and improving my knowledge of project management metho
 
 ## 📚 Currently Learning
 
-- Python
-- Playwright automation testing
+- Project Management Fundamentals
+- Agile & Scrum Methodologies
+- Advanced Excel
+- Project Planning and Coordination
+- Project Documentation and Reporting
 
 ---
 
@@ -129,7 +131,7 @@ pamodhaya.ishani@gmail.com
 
 ---
 
-⭐ **Actively seeking Quality Assurance, DevOps, and Cloud Computing Internship opportunities. Always open to learning, collaborating, and building impactful solutions.**
+⭐ Actively seeking IT Project Management / Project Coordinator Internship opportunities. I'm always open to learning, collaborating with teams, and contributing to successful technology projects.
 
 
 -----
