@@ -28,13 +28,33 @@ I'm continuously learning and improving my knowledge of project management metho
 
 ---
 
-## 🧰 Tech Stack
+## 🧰 Skills & Technologies
+
+### 📊 Project Management & Collaboration
+
+- Project Planning & Coordination
+- Task Management & Tracking
+- Team Collaboration
+- Documentation & Reporting
+- Time Management
+- Agile & Scrum Fundamentals
+
+---
+
+### 📈 Data Analysis & Reporting
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![Microsoft PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat&logo=microsoftpowerpoint&logoColor=white)
+![Microsoft Word](https://img.shields.io/badge/Word-2B579A?style=flat&logo=microsoftword&logoColor=white)
+
+
+---
 
 ### 💻 Programming & Scripting
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
 ---
 
@@ -58,7 +78,7 @@ I'm continuously learning and improving my knowledge of project management metho
 ### 🗄️ Databases
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white&utm_source=chatgpt.com)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white&utm)
 
 ---
 
