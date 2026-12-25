@@ -17,14 +17,24 @@ I'm continuously learning and improving my knowledge of project management metho
 ### 👩‍💻 About Me
 
 - 🎓 Information Technology Undergraduate at SLIIT.
+- 🧪 Interested in Software Quality Assurance and Software Testing.
 - 📊 Interested in IT Project Management and Project Coordination.
+- 🔍 Interested in test case design, bug reporting, and API testing.
 - 📋 Interested in project planning, task tracking, and progress monitoring.
-- 🤝 Enjoy teamwork, collaboration, and coordinating group activities.
-- 📝 Interested in project documentation, reporting, and requirements analysis.
-- 🔄 Exploring Agile and Scrum project management methodologies.
+- 🤝 Enjoy teamwork, collaboration, and problem-solving.
+- 📝 Interested in technical documentation and requirements analysis.
+- 🔄 Exploring Agile and Scrum methodologies.
 - 💻 Have a technical background in software development and databases.
-- 🌱 Always eager to learn new tools, technologies, and project management practices.
-- 🎯 Career Goal: To become a skilled IT Project Coordinator and grow in the field of Project Management.
+- 🌱 Always eager to learn new tools, technologies, and industry practices.
+
+---
+
+### 🎯 Career Interests
+
+- Software Quality Assurance (QA) Intern
+- Software Testing Intern
+- IT Project Management Intern
+- IT Project Coordinator Intern
 
 ---
 
