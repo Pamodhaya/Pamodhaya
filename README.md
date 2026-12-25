@@ -1,7 +1,7 @@
 ## 👋, Hi, I'm Pamodhaya Ishani!
 ---
 
-🎓 Information Technology Undergraduate | 🔍 Aspiring QA Engineer | ☁️ DevOps & Cloud Computing Enthusiast |📍 Sri Lanka
+🎓 Information Technology Undergraduate | 📊 Aspiring IT Project Coordinator | 🚀 Project Management Enthusiast | 📍 Sri Lanka
 
 ---
 
