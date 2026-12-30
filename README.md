@@ -1,7 +1,7 @@
 ## 👋, Hi, I'm Pamodhaya Ishani!
 ---
 
-🎓 Information Technology Undergraduate at SLIIT | 📊 Aspiring IT Project Coordinator | Software Quality Assurance Enthusiast 📍 Sri Lanka
+🎓 Information Technology Undergraduate | 📊 Aspiring IT Project Coordinator | 🧪 Aspiring Software Quality Assurance Professional | 📍 Sri Lanka
 
 ---
 
