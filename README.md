@@ -1,7 +1,9 @@
 ## 👋, Hi, I'm Pamodhaya Ishani!
 ---
 
-🎓 Information Technology Undergraduate | 📊 Aspiring IT Project Coordinator | 🧪 Aspiring Software Quality Assurance Professional |📍 Sri Lanka
+🎓 Information Technology Undergraduate | 📊 Aspiring IT Project Coordinator | 🧪 Aspiring Software Quality Assurance Professional 
+
+📍 Sri Lanka
 
 ---
 
@@ -12,9 +14,13 @@ I'm an Information Technology undergraduate at the Sri Lanka Institute of Inform
 I'm interested in understanding how technology projects are planned, coordinated, developed, and delivered while maintaining software quality and meeting project requirements.
 
 I enjoy exploring both the project management and software testing aspects of IT, including:
-📋 Project Management: Project planning, coordination, documentation, teamwork, and task management.
-🧪 Quality Assurance: Software testing, test case design, identifying defects, and ensuring software quality.
-💻 Technology: Exploring software development concepts, tools, and technologies used in real-world IT projects.
+
+      📋 Project Management: Project planning, coordination, documentation, teamwork, and task management.
+  
+      🧪 Quality Assurance: Software testing, test case design, identifying defects, and ensuring software quality.
+
+      💻 Technology: Exploring software development concepts, tools, and technologies used in real-world IT projects.
+
 
 Through my academic projects and continuous learning, I'm developing my technical, analytical, communication, and problem-solving skills.
 I'm always eager to learn new technologies, collaborate with others, and gain practical experience in the IT industry.
