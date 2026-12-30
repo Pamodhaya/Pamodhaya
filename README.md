@@ -46,8 +46,7 @@ I'm continuously learning and improving my knowledge of project management metho
 - Task Management & Tracking
 - Team Collaboration
 - Documentation & Reporting
-- Time Management
-- Agile & Scrum Fundamentals
+- 
 
 ---
 
