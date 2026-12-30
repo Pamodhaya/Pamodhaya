@@ -1,17 +1,25 @@
 ## 👋, Hi, I'm Pamodhaya Ishani!
 ---
 
-🎓 Information Technology Undergraduate | 📊 Aspiring IT Project Coordinator | 🧪 Aspiring Software Quality Assurance Professional | 📍 Sri Lanka
+🎓 Information Technology Undergraduate | 📊 Aspiring IT Project Coordinator | 🧪 Aspiring Software Quality Assurance Professional |📍 Sri Lanka
 
 ---
 
 Welcome to my GitHub profile!
 
-I'm an Information Technology undergraduate at Sri Lanka Institute of Information Technology (SLIIT) with an interest in IT Project Management, project coordination, and delivering successful technology projects.
+I'm an Information Technology undergraduate at the Sri Lanka Institute of Information Technology (SLIIT), with a strong interest in IT Project Management and Software Quality Assurance.
 
-I enjoy working with teams, organizing tasks, solving problems, and contributing to software development projects. My technical background helps me understand software development processes while developing my skills in project planning, coordination, documentation, and team collaboration.
+I'm interested in understanding how technology projects are planned, coordinated, developed, and delivered while maintaining software quality and meeting project requirements.
 
-I'm continuously learning and improving my knowledge of project management methodologies, tools, and practices.
+I enjoy exploring both the project management and software testing aspects of IT, including:
+📋 Project Management: Project planning, coordination, documentation, teamwork, and task management.
+🧪 Quality Assurance: Software testing, test case design, identifying defects, and ensuring software quality.
+💻 Technology: Exploring software development concepts, tools, and technologies used in real-world IT projects.
+
+Through my academic projects and continuous learning, I'm developing my technical, analytical, communication, and problem-solving skills.
+I'm always eager to learn new technologies, collaborate with others, and gain practical experience in the IT industry.
+
+Currently exploring opportunities to grow in IT Project Management and Software Quality Assurance. 🚀
 
 ---
 ### 👩‍💻 About Me
