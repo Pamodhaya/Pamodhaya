@@ -140,8 +140,6 @@ www.linkedin.com/in/pamodhaya-ishani-450783384
 pamodhaya.ishani@gmail.com
 
 ---
-
-
-
+⭐ Actively seeking IT Project Management / Project Coordinator Internship opportunities. I'm always open to learning, collaborating with teams, and contributing to successful technology projects.
 
 -----
