@@ -65,7 +65,7 @@ Currently exploring opportunities to grow in IT Project Management and Software 
 
 ---
 
-### 📈 Data Analysis & Reporting
+
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=googleanalytics&logoColor=black)
 ![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=libreofficecalc&logoColor=white)
 ![Microsoft PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat&logo=libreofficeimpress&logoColor=white)
